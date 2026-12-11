@@ -1,0 +1,6 @@
+{
+  "name": "RajSolarBox.info",
+  "description": "Learn Solar Tools. Understand Solar Energy. Step-by-step educational guides and tutorials for solar calculators and solar energy concepts under the RajToolBox Network.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

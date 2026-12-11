@@ -1,0 +1,58 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>RajSolarBox.info — Learn Solar Tools. Understand Solar Energy.</title>
+    <meta
+      name="description"
+      content="Learn how to use solar calculators and tools step by step with practical, easy-to-follow tutorials and educational solar guides from RajToolBox Network."
+    />
+    <meta name="author" content="Raj Singh Sengar" />
+    <meta name="robots" content="index, follow" />
+    <link rel="canonical" href="https://rajsolarbox.info/" />
+
+    <!-- Open Graph -->
+    <meta property="og:site_name" content="RajSolarBox.info" />
+    <meta property="og:type" content="website" />
+    <meta property="og:title" content="RajSolarBox.info — Learn Solar Tools. Understand Solar Energy." />
+    <meta
+      property="og:description"
+      content="Learn how to use solar calculators and tools step by step with practical, easy-to-follow tutorials and educational solar guides from RajToolBox Network."
+    />
+    <meta property="og:url" content="https://rajsolarbox.info/" />
+
+    <!-- Twitter / X -->
+    <meta name="twitter:card" content="summary_large_image" />
+    <meta name="twitter:title" content="RajSolarBox.info — Learn Solar Tools. Understand Solar Energy." />
+    <meta
+      name="twitter:description"
+      content="Learn how to use solar calculators and tools step by step with practical, easy-to-follow tutorials and educational solar guides."
+    />
+
+    <!-- Typography: Plus Jakarta Sans (Display) + DM Sans (Body) + JetBrains Mono (Formulas/Tables) -->
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=DM+Sans:ital,opsz,wght@0,9..40,400;0,9..40,500;0,9..40,600;0,9..40,700;1,9..40,400&family=JetBrains+Mono:wght@400;500;600&family=Plus+Jakarta+Sans:wght@600;700;800&display=swap"
+      rel="stylesheet"
+    />
+
+    <!-- Prevent dark-mode flash before React hydration -->
+    <script>
+      (function () {
+        try {
+          var saved = localStorage.getItem('rsb_theme');
+          var prefersDark = window.matchMedia && window.matchMedia('(prefers-color-scheme: dark)').matches;
+          if (saved === 'dark' || (!saved && prefersDark)) {
+            document.documentElement.classList.add('dark');
+          }
+        } catch (e) {}
+      })();
+    </script>
+  </head>
+  <body class="bg-[#F5FAF5] text-[#0F1F15] dark:bg-[#0B1710] dark:text-[#ECF5EF] antialiased selection:bg-[#059669]/20 selection:text-[#14532D] dark:selection:bg-[#059669]/40 dark:selection:text-white">
+    <div id="root"></div>
+    <script type="module" src="/src/main.tsx"></script>
+  </body>
+</html>
